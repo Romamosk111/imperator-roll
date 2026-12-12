@@ -1,0 +1,431 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Император Ролл — доставка роллов и суши в Новосибирске">
+  <title>Император Ролл — японская кухня</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Император Ролл">
+        <img class="brand-logo" src="assets/logo/logo.png" alt="Император Ролл">
+      </a>
+
+      <nav class="navigation" id="navigation">
+        <a href="#catalog">Меню</a>
+        <a href="#sets">Популярное</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <button class="cart-button" id="cartButton" type="button">
+        <span>Корзина</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+
+      <button class="mobile-menu" id="mobileMenu" type="button"
+        aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span></span>
+            ВКУС, ДОСТОЙНЫЙ ИМПЕРАТОРА
+          </div>
+
+          <h1>Искусство<br>японского<br><span>вкуса.</span></h1>
+
+          <p>
+            Свежие роллы, любимые сеты и насыщенные вкусы.
+            Выбирайте своё — мы приготовим с заботой.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#catalog" class="button button-primary">
+              Смотреть меню <span>→</span>
+            </a>
+            <div class="hero-note">
+              <span class="note-icon">✦</span>
+              <span>Готовим после заказа</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <div class="hero-image-placeholder">
+              <span class="placeholder-symbol">帝</span>
+              <span>ИМПЕРАТОР РОЛЛ</span>
+              <small>Вкус, который запоминается</small>
+            </div>
+          </div>
+
+          <div class="hero-stamp">
+            <span>IMPERIAL</span>
+            <strong>味</strong>
+            <span>QUALITY</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>СВЕЖЕСТЬ В КАЖДОМ РОЛЛЕ</span>
+        <span>✦</span>
+        <span>НОВОСИБИРСК</span>
+        <span>✦</span>
+        <span>ИМПЕРАТОР РОЛЛ</span>
+      </div>
+    </section>
+
+    <section class="categories section" id="catalog">
+      <div class="container">
+        <div class="section-heading">
+  <div>
+    <span class="section-label">НАШЕ МЕНЮ</span>
+    <h2 id="catalogTitle">Все блюда</h2>
+  </div>
+</div>
+
+        <div class="category-grid">
+          <button class="category-card active" type="button" data-category="all">
+            <span class="category-name">Все блюда</span>
+            <span class="category-check">✓</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="sets">
+            <span class="category-name">Сеты</span>
+            <span class="category-check">✓</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="rolls">
+            <span class="category-name">Роллы</span>
+            <span class="category-check">✓</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="sushi">
+            <span class="category-name">Суши</span>
+            <span class="category-check">✓</span>
+          </button>
+
+          <button class="category-card" type="button" data-category="wok">
+            <span class="category-name">WOK</span>
+            <span class="category-check">✓</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="sets-section section" id="sets">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">ВЫБОР ИМПЕРАТОРА</span>
+            <h2>Популярные <span>сеты</span></h2>
+          </div>
+          <a href="#products" class="text-link">Всё меню →</a>
+        </div>
+
+        <div class="product-grid featured-grid" id="featuredSetsGrid">
+          <p class="empty-message">Загружаем популярные сеты...</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery-section section" id="delivery">
+      <div class="container delivery-content">
+        <span class="section-label">ПРОСТО И УДОБНО</span>
+        <h2>Ваш любимый вкус<br><span>уже в пути.</span></h2>
+        <p>Выбирайте любимые блюда и оформляйте заказ.</p>
+        <a href="#catalog" class="button button-primary">Выбрать блюда →</a>
+      </div>
+    </section>
+
+    <section class="products-section section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">ПОЛНОЕ МЕНЮ</span>
+            <h2>Вкусные <span>моменты</span></h2>
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid">
+          <p class="empty-message">Загружаем каталог...</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer-inner">
+      <a class="brand" href="#">
+        <img class="brand-logo" src="assets/logo/logo.png" alt="Император Ролл">
+      </a>
+      <p>© 2026 Император Ролл. Демонстрационный проект.</p>
+    </div>
+  </footer>
+
+  <!-- КОРЗИНА -->
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer"
+    aria-label="Корзина" aria-hidden="true">
+
+    <div class="cart-header">
+      <div>
+        <span class="section-label">ВАШ ЗАКАЗ</span>
+        <h2>Корзина</h2>
+      </div>
+      <button class="cart-close" id="cartClose" type="button"
+        aria-label="Закрыть корзину">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <span>🛍</span>
+        <h3>Пока здесь пусто</h3>
+        <p>Добавьте что-нибудь вкусное из нашего меню.</p>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Итого:</span>
+        <strong id="cartTotal">0 ₽</strong>
+      </div>
+      <button class="checkout-button" id="checkoutButton"
+        type="button" disabled>
+        Перейти к оформлению <span>→</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ОФОРМЛЕНИЕ ЗАКАЗА -->
+
+  <div class="checkout-overlay" id="checkoutOverlay">
+    <div class="checkout-modal">
+
+      <div class="checkout-header">
+        <div>
+          <span class="section-label">ПОСЛЕДНИЙ ШАГ</span>
+          <h2>Оформление заказа</h2>
+        </div>
+        <button class="checkout-close" id="checkoutClose"
+          type="button" aria-label="Закрыть оформление">×</button>
+      </div>
+
+      <form id="checkoutForm">
+
+        <label for="customerName">Ваше имя</label>
+        <input
+          type="text"
+          id="customerName"
+          name="customerName"
+          placeholder="Как к вам обращаться?"
+          autocomplete="name"
+          required
+        >
+
+        <label for="customerPhone">Номер телефона</label>
+        <input
+          type="tel"
+          id="customerPhone"
+          name="customerPhone"
+          value="+7"
+          placeholder="+7 (999) 123-45-67"
+          autocomplete="tel"
+          inputmode="tel"
+          maxlength="18"
+          required
+        >
+
+        <!-- СПОСОБ ПОЛУЧЕНИЯ -->
+
+        <div class="checkout-field">
+          <label>Способ получения заказа</label>
+
+          <div class="delivery-type-options">
+            <label class="delivery-type-option">
+              <input
+                type="radio"
+                name="orderType"
+                value="delivery"
+                checked
+              >
+              <span>
+                <strong>Доставка</strong>
+                <small>Привезём к вам</small>
+              </span>
+            </label>
+
+            <label class="delivery-type-option">
+              <input
+                type="radio"
+                name="orderType"
+                value="pickup"
+              >
+              <span>
+                <strong>Самовывоз</strong>
+                <small>Заберёте сами</small>
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <!-- АДРЕС ДОСТАВКИ -->
+
+        <div id="deliveryFields">
+
+          <div class="checkout-field">
+            <label for="customerStreet">Улица и дом</label>
+            <input
+              type="text"
+              id="customerStreet"
+              name="customerStreet"
+              placeholder="Например, ул. Ленина, дом 10"
+              autocomplete="street-address"
+              required
+            >
+          </div>
+
+          <div class="checkout-address-grid">
+
+            <div>
+              <label for="customerApartment">Квартира</label>
+              <input
+                type="text"
+                id="customerApartment"
+                name="customerApartment"
+                placeholder="Квартира"
+              >
+            </div>
+
+            <div>
+              <label for="customerEntrance">Подъезд</label>
+              <input
+                type="text"
+                id="customerEntrance"
+                name="customerEntrance"
+                placeholder="Подъезд"
+              >
+            </div>
+
+            <div>
+              <label for="customerFloor">Этаж</label>
+              <input
+                type="text"
+                id="customerFloor"
+                name="customerFloor"
+                placeholder="Этаж"
+              >
+            </div>
+
+            <div>
+              <label for="customerIntercom">Домофон</label>
+              <input
+                type="text"
+                id="customerIntercom"
+                name="customerIntercom"
+                placeholder="Код"
+              >
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- ТОЧКА САМОВЫВОЗА -->
+
+        <div id="pickupFields" hidden>
+          <label for="pickupPoint">Выберите филиал</label>
+
+          <select id="pickupPoint" name="pickupPoint">
+            <option value="">Выберите точку самовывоза</option>
+            <option value="Связистов, 113а">Связистов, 113а</option>
+            <option value="Забалуева, 49 к1">Забалуева, 49 к1</option>
+            <option value="1-й Порт-Артурский переулок, 80">
+              1-й Порт-Артурский переулок, 80
+            </option>
+            <option value="Космическая, 21 к2">Космическая, 21 к2</option>
+          </select>
+
+          <div class="pickup-map-heading">
+            <strong>Наши филиалы на карте</strong>
+            <span>Нажмите на метку, чтобы посмотреть адрес</span>
+          </div>
+
+          <div id="pickupMap" aria-label="Карта филиалов самовывоза"></div>
+
+          <button type="button" id="locateMeButton" class="locate-me-button">
+            Моё местоположение
+          </button>
+        </div>
+
+        <!-- СПОСОБ ОПЛАТЫ -->
+
+        <div class="checkout-field">
+          <label for="paymentType">Способ оплаты</label>
+
+          <select id="paymentType" name="paymentType" required>
+            <option value="">Выберите способ оплаты</option>
+            <option value="Наличными при получении">
+              Наличными при получении
+            </option>
+            <option value="Картой при получении">
+              Картой при получении
+            </option>
+          </select>
+        </div>
+
+        <!-- КОММЕНТАРИЙ -->
+
+        <label for="customerComment">Комментарий к заказу</label>
+        <textarea
+          id="customerComment"
+          name="customerComment"
+          placeholder="Дополнительные пожелания..."
+          rows="3"
+        ></textarea>
+
+        <div class="checkout-total">
+          <span>Сумма заказа</span>
+          <strong id="checkoutTotal">0 ₽</strong>
+        </div>
+
+        <button class="checkout-submit" type="submit">
+          Подтвердить заказ
+        </button>
+
+        <p class="checkout-notice">
+          После подтверждения заказ будет отправлен в ресторан.
+        </p>
+
+      </form>
+    </div>
+  </div>
+
+  <script src="js/catalog.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+
+  <!-- Яндекс Карты: замените YOUR_YANDEX_API_KEY на свой ключ -->
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=0085c91b-d984-4324-a391-5ff649dfdcb2&lang=ru_RU"></script>
+  <script src="js/map.js"></script>
+
+</body>
+</html>
