@@ -477,7 +477,11 @@ if (catalogTitle) {
       }
 
       try {
-        const response = await fetch("/api/order", {
+        const response = await fetch(
+  window.location.hostname === "localhost"
+    ? "/api/order"
+    : "https://imperator-roll-api.roma-mosk655.workers.dev",
+  {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
